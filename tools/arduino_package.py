@@ -120,7 +120,7 @@ def release(out):
     print(f"wrote {archive} ({len(data)} bytes) and {index_path}")
 
 
-def publish(out):
+def publish(out, notes_file=None):
     archive = out / f"lgr-rp2040-{VERSION}.zip"
     index_path = out / "package_lgr_index.json"
     if not archive.exists() or not index_path.exists():
@@ -139,6 +139,7 @@ def publish(out):
     )
     if lookup.returncode == 0:
         sys.exit(f"{tag} already has a release; bump VERSION")
+    notes = ["--notes-file", str(notes_file)] if notes_file else ["--generate-notes"]
     created = subprocess.run(
         [
             "gh",
@@ -150,7 +151,7 @@ def publish(out):
             REPO,
             "--title",
             f"lgr-rp2040 {VERSION}",
-            "--generate-notes",
+            *notes,
         ]
     )
     if created.returncode != 0:
@@ -173,6 +174,11 @@ def main():
         default=RELEASES,
         help="release/publish: where the zip and index live (default releases/)",
     )
+    ap.add_argument(
+        "--notes-file",
+        type=Path,
+        help="publish: release notes from this file (default: generate them)",
+    )
     args = ap.parse_args()
     if args.step == "install":
         install()
@@ -181,7 +187,7 @@ def main():
     if args.step == "release":
         release(args.out)
     else:
-        publish(args.out)
+        publish(args.out, args.notes_file)
 
 
 if __name__ == "__main__":
