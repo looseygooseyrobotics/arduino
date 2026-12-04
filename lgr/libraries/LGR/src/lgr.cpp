@@ -49,7 +49,7 @@ static critical_section_t lock;
 Motor::Motor(MotorPort port, bool reversed) : _port(port), _reversed(reversed) {
   if (started) {
     begin();
-  } else {
+  } else if (motorCount < MAX_PARTS) {
     motors[motorCount++] = this;
   }
 }
