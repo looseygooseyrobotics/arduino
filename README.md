@@ -19,6 +19,12 @@
 Don't install the **Adafruit TinyUSB** library from the Library Manager. The Pico core has its own, and a second copy
 breaks the build.
 
+## Releases
+
+Every version is tagged and published under
+[Releases](https://github.com/looseygooseyrobotics/arduino/releases), with the package zip attached and notes saying
+what changed. Boards Manager installs the newest one.
+
 ## Use it in a sketch
 
 Include the library, declare the robot's parts as globals, and read the controller in `loop()`:
