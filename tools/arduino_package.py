@@ -39,7 +39,7 @@ SRC = ROOT / "lgr"
 RELEASES = ROOT / "releases"
 BUILD = ROOT / "build"
 
-VERSION = "0.2.0"
+VERSION = "0.3.0"
 BUNDLED = {"Pico_PIO_USB": "0.7.3", "Adafruit_NeoPixel": "1.15.5"}
 INDEX_URL = "https://arduino.looseygooseyrobotics.com/package_lgr_index.json"
 WEBSITE = "https://looseygooseyrobotics.com"

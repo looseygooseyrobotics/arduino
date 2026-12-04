@@ -12,6 +12,25 @@
         {
           "name": "Loosey Goosey Robotics",
           "architecture": "rp2040",
+          "version": "0.3.0",
+          "category": "Contributed",
+          "url": "https://github.com/looseygooseyrobotics/arduino/releases/download/v0.3.0/lgr-rp2040-0.3.0.zip",
+          "archiveFileName": "lgr-rp2040-0.3.0.zip",
+          "checksum": "SHA-256:d5ccac4f8ee29a9c41566782abaac632ca6c51f47ad16d85cc153f53d6e09b9d",
+          "size": "155504",
+          "help": {
+            "online": "https://looseygooseyrobotics.com"
+          },
+          "boards": [
+            {
+              "name": "goosebrain"
+            }
+          ],
+          "toolsDependencies": []
+        },
+        {
+          "name": "Loosey Goosey Robotics",
+          "architecture": "rp2040",
           "version": "0.2.0",
           "category": "Contributed",
           "url": "https://github.com/looseygooseyrobotics/arduino/releases/download/v0.2.0/lgr-rp2040-0.2.0.zip",

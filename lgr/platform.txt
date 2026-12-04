@@ -2,4 +2,4 @@
 # inherits through `build.core=rp2040:rp2040` in boards.txt. Only these override it.
 
 name=Loosey Goosey Robotics
-version=0.2.0
+version=0.3.0
